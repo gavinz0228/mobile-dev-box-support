@@ -1,6 +1,6 @@
 # DevBoxMobile Privacy Policy
 
-Last updated: October 9, 2026
+Last updated: December 18, 2026
 
 DevBoxMobile does not collect, sell, or transmit personal information to the
 developer. Server profiles, request history, preferences, and task history are
@@ -24,6 +24,31 @@ notification allows users to manage and disconnect active connections; it does
 not guarantee survival after process termination.
 
 ## Files and backups
+
+### Coding-agent conversations (iOS and macOS)
+
+When you send a coding task, DevBox transports the message over SSH to Codex or
+Claude Code on your selected server. The agent may send messages, project
+context, and tool results to its provider according to that CLI's configuration
+and the provider's policies. DevBox does not receive or copy the CLI's provider
+login credentials. SSH credentials continue to use the app's existing Keychain
+handling.
+
+Conversation transcripts, tool output, diffs, and remote session identifiers are
+cached in the app's local Application Support directory, with owner-only file
+permissions and iOS file protection. This directory is excluded from automatic
+system backups. Remote CLI transcripts remain on the server under the CLI's
+own retention settings. No conversation data is sent to the developer.
+
+### Shell AI assistant (iOS and macOS)
+
+When you use the optional Shell AI Assistant, your prompt and (if enabled)
+recent terminal screen output are sent directly from your device to the LLM
+provider or custom API endpoint you configured in Settings. API keys are stored
+in Apple Keychain and are sent only to your selected endpoint; no prompts,
+terminal output, or API keys are sent to the developer.
+
+### File transfers and server backups
 
 Uploads, downloads, CSV exports and manual encrypted backups are stored in
 locations chosen by the user. A selected cloud document provider may process
