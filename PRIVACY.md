@@ -1,6 +1,6 @@
 # DevBoxMobile Privacy Policy
 
-Last updated: December 18, 2026
+Last updated: December 22, 2026
 
 DevBoxMobile does not collect, sell, or transmit personal information to the
 developer. Server profiles, request history, preferences, and task history are
@@ -47,6 +47,18 @@ recent terminal screen output are sent directly from your device to the LLM
 provider or custom API endpoint you configured in Settings. API keys are stored
 in Apple Keychain and are sent only to your selected endpoint; no prompts,
 terminal output, or API keys are sent to the developer.
+
+### Remote Desktop — RDP and VNC (iOS and macOS)
+
+When you use optional Remote Desktop connections (RDP or VNC), your device
+connects directly to the host you configure—either over a direct network
+connection or through a loopback-only SSH tunnel relayed over your selected SSH
+server. Profile metadata is stored locally on your device, and passwords are
+stored in Apple Keychain. For RDP connections, server TLS/X.509 certificate
+pins are stored locally per logical target. When clipboard sharing is enabled,
+clipboard text is exchanged only between your device and the active remote
+desktop session. No screen frames, input events, credentials, clipboard data, or
+remote desktop traffic are sent to the developer.
 
 ### File transfers and server backups
 
