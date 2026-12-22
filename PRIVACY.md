@@ -42,11 +42,16 @@ own retention settings. No conversation data is sent to the developer.
 
 ### Shell AI assistant (iOS and macOS)
 
-When you use the optional Shell AI Assistant, your prompt and (if enabled)
-recent terminal screen output are sent directly from your device to the LLM
-provider or custom API endpoint you configured in Settings. API keys are stored
-in Apple Keychain and are sent only to your selected endpoint; no prompts,
-terminal output, or API keys are sent to the developer.
+When you use the optional Shell AI Assistant with an LLM API provider, your
+prompt and (if enabled) recent terminal screen output are sent directly from
+your device to the LLM provider or custom API endpoint you configured in
+Settings. API keys are stored in Apple Keychain and are sent only to your
+selected endpoint. When you choose a coding agent CLI already installed on your
+SSH server (Codex, Claude Code, Antigravity, Pi Agent, Hermes Agent, or
+OpenClaw), DevBox invokes that CLI over SSH in proposal-only mode using the
+server's existing CLI configuration; prompts and terminal output are processed
+by that CLI and its provider under their own policies. No prompts, terminal
+output, or API keys are sent to the developer.
 
 ### Remote Desktop — RDP and VNC (iOS and macOS)
 
